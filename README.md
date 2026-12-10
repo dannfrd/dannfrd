@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0ea5e9,50:6366f1,100:14b8a6&height=240&section=header&text=Ardan%20Ferdiansah&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20Clean%20UI%20%C2%B7%20Scalable%20Backend&descSize=18&descAlignY=62" alt="Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0ea5e9,50:6366f1,100:14b8a6&height=260&section=header&text=Ardan%20Ferdiansah&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Clean%20UI%20%C2%B7%20Scalable%20Backend&descSize=18&descAlignY=60" alt="Header" width="100%" />
 
 <a href="https://github.com/dannfrd">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Building+modern+web+apps+%F0%9F%9A%80;React+%7C+Next.js+%7C+Node.js+%7C+Express;Clean+UI+%E2%80%A2+Scalable+Backend+%E2%80%A2+Solid+Performance;Now+learning%3A+Cloud+%26+DevOps+%E2%98%81%EF%B8%8F" alt="Typing animation" />
@@ -51,7 +51,7 @@ const ardan = {
 
     </td>
     <td width="40%" align="center">
-      <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Animation.gif" width="260" alt="Coding animation" />
+      <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="300" alt="Developer at work animation" />
     </td>
   </tr>
 </table>
@@ -78,24 +78,19 @@ const ardan = {
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dannfrd&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dannfrd&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dannfrd&theme=tokyonight" alt="Profile details" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dannfrd&theme=tokyonight" alt="GitHub stats" />
+  <br />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dannfrd&theme=tokyonight" alt="Repos per language" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dannfrd&theme=tokyonight" alt="Most commit language" />
   <br />
   <img src="https://streak-stats.demolab.com?user=dannfrd&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dannfrd&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
-</div>
-
-### 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dannfrd&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies" />
 </div>
 
 ### 🐍 Contribution Snake
 
 <div align="center">
-  <!-- Generated daily from my real contributions by .github/workflows/snake.yml (Platane/snk) -->
+  <!-- Generated every 12h from real contributions by .github/workflows/snake.yml (Platane/snk) -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dannfrd/dannfrd/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dannfrd/dannfrd/output/github-contribution-grid-snake.svg" />
@@ -105,7 +100,7 @@ const ardan = {
 
 ---
 
-## 💼 Featured Project
+## 💼 Featured Projects
 
 <div align="center">
 
@@ -113,6 +108,11 @@ const ardan = {
 |---|---|
 | **🩺 App Dermify** | Modern web app built with a clean UI and a solid backend. |
 | 🔗 Live | [app.dermify.my.id](https://app.dermify.my.id/#top) |
+
+<br />
+
+<img src="./project2.png" width="48%" alt="Karang Taruna Krida Yasa Baru website" />
+<img src="./project3.png" width="48%" alt="Todo List App" />
 
 </div>
 
