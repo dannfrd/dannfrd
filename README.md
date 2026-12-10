@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0ea5e9,50:6366f1,100:14b8a6&height=260&section=header&text=Ardan%20Ferdiansah&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Clean%20UI%20%C2%B7%20Scalable%20Backend&descSize=18&descAlignY=60" alt="Header" width="100%" />
+<img src="./assets/header.svg" alt="Ardan Ferdiansah - Full Stack Developer" width="100%" />
 
 <a href="https://github.com/dannfrd">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Building+modern+web+apps+%F0%9F%9A%80;React+%7C+Next.js+%7C+Node.js+%7C+Express;Clean+UI+%E2%80%A2+Scalable+Backend+%E2%80%A2+Solid+Performance;Now+learning%3A+Cloud+%26+DevOps+%E2%98%81%EF%B8%8F" alt="Typing animation" />
@@ -29,38 +29,30 @@ Halo, saya **Ardan Ferdiansah**, Full Stack Developer. Saya membangun aplikasi w
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🧑‍💻 About Me
 
+<div align="center">
 <table>
   <tr>
-    <td width="60%" valign="top">
-
-```ts
-const ardan = {
-  role: "Full Stack Developer",
-  focus: ["React", "Next.js", "Node.js", "Express"],
-  database: ["PostgreSQL", "MySQL"],
-  ui: ["Tailwind CSS", "Figma"],
-  deploy: ["Vercel", "GitHub"],
-  learning: "Cloud & DevOps",
-  motto: "Ship clean. Ship fast. Keep learning.",
-} as const;
-```
-
+    <td width="62%" valign="middle" align="center">
+      <img src="./assets/terminal.svg" width="100%" alt="about.ts terminal animation" />
     </td>
-    <td width="40%" align="center">
-      <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="300" alt="Developer at work animation" />
+    <td width="38%" valign="middle" align="center">
+      <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="100%" alt="Developer at work animation" />
     </td>
   </tr>
 </table>
+</div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🛠 Tech Stack
 
 <div align="center">
+  <img src="./assets/skills-marquee.svg" width="100%" alt="Tech stack marquee" />
+  <br />
 
 **Frontend**<br />
 <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&theme=dark" alt="Frontend" />
@@ -70,10 +62,9 @@ const ardan = {
 
 **Tools & Deploy**<br />
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark" alt="Tools" />
-
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📈 GitHub Stats
 
@@ -98,7 +89,7 @@ const ardan = {
   </picture>
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 💼 Featured Projects
 
@@ -109,22 +100,18 @@ const ardan = {
 | **🩺 App Dermify** | Modern web app built with a clean UI and a solid backend. |
 | 🔗 Live | [app.dermify.my.id](https://app.dermify.my.id/#top) |
 
-<br />
-
 <img src="./project2.png" width="48%" alt="Karang Taruna Krida Yasa Baru website" />
 <img src="./project3.png" width="48%" alt="Todo List App" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🎯 Current Goals
 
 - 🏗️ Build more production-ready full stack applications
 - ⚡ Improve API architecture and backend performance
 - ☁️ Learn Cloud & DevOps
-
----
 
 ## 🤝 Let's Connect
 
